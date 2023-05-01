@@ -12,6 +12,10 @@ There is also some extra resources regarding this motherboard on [The Retro Web]
 
 After playing with this motherboard for a while, I have gathered some findings regarding using this motherboard.
 
+## BIOS Choice
+
+Before anything, you should update the BIOS.
+
 ## CPU Support
 
 This motherboard supports socket 7 and super socket 7 CPUs. This means you could go all the way up to AMD K6-3.
