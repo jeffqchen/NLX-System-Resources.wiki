@@ -20,6 +20,7 @@ However, due to the FSB being capped at 83.3MHz, and the CXT core capped at 6x (
 
 This motherboard also has a Vcore floor at 2.1V. This is 0.1V higher than AMD K6-2, but shouldn't have any significant ill effect.
 
+
 In my case for an AMD K6-2+ 500MHz:
 - BUS Frequency Multiplier: 2x (replaced by 6x thanks to the CXT core):
   - BF0 [2-3]
@@ -36,8 +37,21 @@ In my case for an AMD K6-2+ 500MHz:
 
 *This was due to the fact that the onboard IDE controller (and potentially other PCI devices) could not function properly at 83MHz.*
 
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_frequency.jpg">
+
 - CPU Vcore: 2.1V
   - VID0 [1-2]
   - VID1 [2-3]
   - VID2 [2-3]
   - VID3 [2-3]
+
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_vcore.jpg">
+
+## Disable Onboard L2 Cache
+
+When you use a non-standard FSB like 83.3MHz, I have noticed the onboard L2 cache will not function properly and will throw out all kinds of scary errors, rendering the computer non-functional.
+
+Simply disable the onboard L2 cache by going into the BIOS.
+- [BIOS Features Setup] > [External Cache] > [Disabled]
+
+This will have a performance impact on CPUs without built-in L2 cache, such as the K6-2. This is why I chose the K6-2+ instead for my setup.
