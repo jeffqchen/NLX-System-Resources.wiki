@@ -16,7 +16,9 @@ After playing with this motherboard for a while, I have gathered some findings r
 
 Before anything, you should update the BIOS. I highly recommend using the [Patched 4.51PG 0109n-5 version](https://theretroweb.com/motherboards/s/asus-sp98-n#downloads), since it offers a lot of fixes and upgrades, such as new CPU support, as well as larger IDE hard disk support.
 
-Flashing from DOS is a bit tricky, as all the awdflash versions I found online did not want to flash this BIOS. I ended up using UniFlash and it did agree to work - to an extent - and bricked my motherboard. But luckily -
+Flashing from DOS is a bit tricky, as none of the awdflash versions I found online could flash this BIOS. I ended up using UniFlash and it did agree to work - to an extent - and bricked my motherboard. It could be due to the fact I was running a non-standard FSB and flashed the BIOS from my IDE device. But there was no way to tell exactly.
+
+But luckily -
 
 ### Flashing with a chip programmer
 The BIOS chip is a Winbond W29EE011-15 EEPROM. It's very common and should be widely supported by all the programmers.
