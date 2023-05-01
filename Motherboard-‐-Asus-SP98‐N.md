@@ -82,3 +82,9 @@ Use a standalone PCI-based video card when possible, and make sure you disable t
 *Do not believe in the manual, which claims the motherboard would recognize the external video card and disable the onboard one - it only worked in BIOS, but Windows can still see the SiS chip.*
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_disable_vga.jpg">
+
+## Missing Onboard Network Adapter
+
+Some variants of this motherboard might come without the onboard Intel 10/100M ethernet controller (such as board variant M5PA42).
+
+Due to the limited number of PCI slots available on this system, I chose to go out of my way and populate the missing components and restore the missing ethernet controller. The effort was a success.
