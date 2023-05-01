@@ -85,7 +85,7 @@ Use a standalone PCI-based video card when possible, and make sure you disable t
 
 ## Missing Onboard Network Adapter
 
-<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/missing_nic.jpg" width=400>
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/missing_nic.jpg" width=600>
 
 Some variants of this motherboard might come without the onboard Intel 10/100M ethernet controller (such as board variant M5PA42).
 
