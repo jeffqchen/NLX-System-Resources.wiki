@@ -66,4 +66,6 @@ As soon as you enable the integrated SiS graphics chip, your memory performance 
 
 Use a standalone PCI-based video card when possible, and make sure you disable the onboard video chip with the jumpers onboard.
 
+*Do not believe in the manual, which claims the motherboard would recognize the external video card and disable the onboard one - it only worked in BIOS, but Windows can still see the SiS chip.*
+
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_disable_vga.jpg">
