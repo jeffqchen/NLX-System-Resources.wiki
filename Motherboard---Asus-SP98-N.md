@@ -21,7 +21,7 @@ However, due to the FSB being capped at 83.3MHz, and the CXT core capped at 6x (
 This motherboard also has a Vcore floor at 2.1V. This is 0.1V higher than AMD K6-2, but shouldn't have any significant ill effect.
 
 In my case for an AMD K6-2+ 500MHz:
-- BUS Frequency Multiplier: 2x (replaced by 6x due to the CXT core):
+- BUS Frequency Multiplier: 2x (replaced by 6x thanks to the CXT core):
   - BF0 [2-3]
   - BF1 [1-2]
   - BF2 [1-2]
@@ -33,6 +33,8 @@ In my case for an AMD K6-2+ 500MHz:
 
 - PCI Frequency Selection: Asynchronous PCI (32MHz)
   - FS3 [2-3]
+
+*This was due to the fact that the onboard IDE controller (and potentially other PCI devices) could not function properly at 83MHz.*
 
 - CPU Vcore: 2.1V
   - VID0 [1-2]
