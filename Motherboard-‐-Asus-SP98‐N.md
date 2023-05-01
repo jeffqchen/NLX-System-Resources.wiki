@@ -31,7 +31,7 @@ This motherboard supports socket 7 and super socket 7 CPUs. This means you could
 
 However, due to the FSB being capped at 83.3MHz, and the CXT core capped at 6x (replacing 2x), the highest clock you can get will be 83.3 * 6 = ~500MHz.
 
-This motherboard also has a Vcore floor at 2.1V. This is 0.1V higher than AMD K6-2, but shouldn't have any significant ill effect.
+This motherboard also has a Vcore floor at 2.1V. This is 0.1V higher than what AMD K6-2 wants, but shouldn't have any significant ill effect.
 
 
 In my case for an AMD K6-2+ 500MHz:
