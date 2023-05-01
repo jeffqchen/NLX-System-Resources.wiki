@@ -65,3 +65,5 @@ Despite the bold claim from the user manual, I could never achieve the claimed 5
 As soon as you enable the integrated SiS graphics chip, your memory performance will be slashed to less than 1/3 of what it should be. This very badly impacts the performance of the computer to a degree that it's close to unusable. Audio playback will constantly stutter, screen animation will become sluggish, and game performance will be out of the window.
 
 Use a standalone PCI-based video card when possible, and make sure you disable the onboard video chip with the jumpers onboard.
+
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_disable_vga.jpg">
