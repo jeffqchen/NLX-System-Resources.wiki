@@ -62,7 +62,7 @@ In my case for an AMD K6-2+ 500MHz:
 
 ## Disable Onboard L2 Cache
 
-When you use a non-standard FSB like 83.3MHz, I have noticed the onboard L2 cache will not function properly and will throw out all kinds of scary errors, rendering the computer non-functional.
+When using a non-standard FSB like 83.3MHz, I have noticed the onboard L2 cache will not function properly, and will throw out all kinds of messy errors, rendering the computer non-functional.
 
 Simply disable the onboard L2 cache by going into the BIOS.
 - [BIOS Features Setup] > [External Cache] > [Disabled]
