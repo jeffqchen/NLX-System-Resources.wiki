@@ -48,7 +48,7 @@ In my case for an AMD K6-2+ 500MHz:
 - PCI Frequency Selection: Asynchronous PCI (32MHz)
   - FS3 [2-3]
 
-*This was due to the fact that the onboard IDE controller (and potentially other PCI devices) could not function properly at 83MHz.*
+*This was due to the fact that the onboard IDE controller (and potentially other PCI devices) could not function properly at 41.7MHz.*
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_frequency.jpg">
 
