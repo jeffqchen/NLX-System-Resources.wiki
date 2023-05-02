@@ -89,6 +89,14 @@ Use a standalone PCI-based video card when possible, and make sure you disable t
 
 Some USB devices can cause the computer to boot-loop right after POST. If your computer is stuck in a boot loop, try removing any USB device first.
 
+## CDROM Adapter Board
+
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/cdrom_pins.jpg" width=600>
+
+This motherboard uses a proprietary 2mm-pitched, 50-1 pin CDROM connector. It requires a special cable to connect to a slimline JAE-50 IDE CDROM drive. If yours is missing, I have created a solution.
+
+<img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/cdrom_adapter.jpg" width=600>
+
 ## Missing Onboard Network Adapter
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/missing_nic.jpg" width=600>
