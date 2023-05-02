@@ -34,4 +34,10 @@ Flash the Gotek with [FlashFloppy](https://github.com/keirf/flashfloppy), then r
 
 Fix the Gotek PCB onto the drive bay tray with some M3 screws and nuts.
 
+Shuck the SD card extender, fit the bare assembly into the tray. Slide the "SD Cover & Screen Support" over the top of the SD card extender.
+
+Slide the faceplate onto the front of the tray. Slide the OLED screen into its slot between the faceplace and the screen support.
+
+*Note the faceplace is not fixed. This is for tolerance purpose.*
+
 # CDROM Adapter Board
