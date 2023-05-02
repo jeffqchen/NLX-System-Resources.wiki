@@ -87,3 +87,10 @@ If you want to modify the MAC address during this step, there are some rules tha
 This is the component map for your reference.
 
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/nic/component_map.jpg>
+
+-------------
+# Next Steps
+
+You will need new opening for the RJ-45 port and the LED array. I opted to create a 3D-printed bracket since the original bracket was made of stainless steel and supposedly difficult to cut through.
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/back_just.jpg width=600>
