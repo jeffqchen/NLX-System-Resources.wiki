@@ -1,3 +1,5 @@
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/asus_sp98n.jpg width=600>
+
 The Asus SP98-N is an NLX form factor motherboard. This motherboard is still available on eBay as of now.
 
 -----------
