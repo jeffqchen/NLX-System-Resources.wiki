@@ -10,11 +10,6 @@ Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC pop
 
 -------------
 # BOM
-## Through Hole
-- RJ-45 - 0956223981
-- LAN-LED - WP934SA/LILYLGD
-- D5 - 1N5817
-- X4 - ATS250B-E
 
 ## Chips
 - U19 - SB82558B (the main NIC chip)
@@ -26,7 +21,7 @@ Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC pop
 - U41 - LM393DT
 - Q16 - BSS316NH6327XTSA1
 
-## Passive (Imperial 0603 size unless specified otherwise)
+## Passive Components (Imperial 0603 size unless specified otherwise)
 
 ### Resistors
 - R86 - 1K Ohm
@@ -52,6 +47,26 @@ Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC pop
 - C155, C156, C157, C158 - 47pF 50V
 - C192, C193 - 22pF 50V
 - C159, C190, CB63, CB64, CB65, CB78, CB92, CB98, CB99, CB100, CB101, CB116, CB193 - 0.1uF 25V
+
+## Through Hole Components
+- RJ-45 - 0956223981
+- LAN-LED - WP934SA/LILYLGD
+- D5 - 1N5817
+- X4 - ATS250B-E
+
+-------------
+# Preparing The Components
+
+## U19 - SB82558B
+
+The NIC chip. There's only one seller on eBay that sells it right now, and they are not responding. I instead bought an Intel 10/100M Ethernet Adapter and harvested the main chip from it. Keyword for search should include Intel 10/100 Ethernet, sb82558b, SL2P4.
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/nic/SL2P4.jpg width=600>
+
+## U22 - M93C46-RMN3TP/K
+This is the EEPROM storing the MAC address and hardware configuration info. You can simply transfer the chip from the NIC to your motherboard, or de-solder it from the NIC, dump the content, and program it into the new chip you bought.
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/nic/eeprom.jpg width=600>
 
 -------------
 # Component Map
