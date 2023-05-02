@@ -1,4 +1,4 @@
-Welcome to the NLX-System-Resources wiki!
+Welcome to the Asus NLX System Resources wiki!
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/front_diag.jpg">
 
