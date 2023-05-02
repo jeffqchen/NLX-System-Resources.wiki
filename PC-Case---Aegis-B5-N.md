@@ -12,8 +12,8 @@ Living in the present day, we obviously can't be bother by swapping real floppy 
 
 ## Gotek
 
-<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_sfr1m44-fu.jpg width=400>
-<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_pcb.jpg width=400>
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_sfr1m44-fu.jpg height=400>
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_pcb.jpg height=400>
 <img src=>
 
 You will need a Gotek (preferably SFR1M44-FU) with the most common PCB design.
