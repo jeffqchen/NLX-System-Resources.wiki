@@ -56,3 +56,5 @@ Connect an IDE cable to the SD2IDE adapter. Connect a floppy drive cable to the 
 
 
 # CDROM Adapter Board
+
+The CDROM 
