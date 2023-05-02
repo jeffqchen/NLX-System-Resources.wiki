@@ -50,7 +50,9 @@ Flip over the metal cage, fix the "SD IDE Mount" to the bottom with some M3 scre
 
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/sd2ide_bracket.jpg width=600>
 
+Connect an IDE cable to the SD2IDE adapter. Connect a floppy drive cable to the back of the Gotek. Connect power from the PSU to the devices.
 
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/sd2ide_bracket.jpg width=600>
 
 
 # CDROM Adapter Board
