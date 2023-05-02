@@ -44,7 +44,7 @@ Fix the PCB to the bottom tray with some M3 screws and nuts. Make sure the SD ca
 
 Fix this entire assembly into the floppy drive slot of the metal cage with M2 screws and nuts.
 
-https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/floppy_sd_combo_naked.jpg?raw=true
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/floppy_sd_combo_naked.jpg width=600>
 
 Flip over the metal cage, fix the "SD IDE Mount" to the bottom with some M3 screws and nuts.
 
