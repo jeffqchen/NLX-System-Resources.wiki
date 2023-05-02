@@ -30,7 +30,9 @@ You need proper equipments and solid soldering skills to pull this one off. Don'
 - U41 - LM393DT
 - Q16 - BSS316NH6327XTSA1
 
-## Passive Components (Imperial 0603 size unless specified otherwise)
+## Passive Components
+
+All imperial 0603 size unless specified otherwise.
 
 ### Resistors
 - R86 - 1K Ohm
