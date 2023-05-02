@@ -1,3 +1,0 @@
-
-
-# CDROM Adapter Board
