@@ -17,7 +17,7 @@ Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC pop
 - X4 - ATS250B-E
 
 ## Chips
-- U19 - SB82558B
+- U19 - SB82558B (the main NIC chip)
 - U20 - SN74HCT14DR
 - U21 - SN74HCT14DR
 - U21A - SN74HC132DR
@@ -26,9 +26,9 @@ Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC pop
 - U41 - LM393DT
 - Q16 - BSS316NH6327XTSA1
 
-## Passive
+## Passive (Imperial 0603 size unless specified otherwise)
 
-### Resistors (Imperial 0603 size unless specified otherwise)
+### Resistors
 - R86 - 1K Ohm
 - R88 - 10K Ohm
 - R95 - 100K Ohm
