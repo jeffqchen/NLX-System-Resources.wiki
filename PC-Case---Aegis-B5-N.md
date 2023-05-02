@@ -32,12 +32,18 @@ Necessary parts:
 
 Flash the Gotek with [FlashFloppy](https://github.com/keirf/flashfloppy), then replace the stock sectioned display with an OLED display.
 
-Fix the Gotek PCB onto the drive bay tray with some M3 screws and nuts.
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/floppy_combo_assembly_1.jpg width=600>
 
-Shuck the SD card extender, fit the bare assembly into the tray. Slide the "SD Cover & Screen Support" over the top of the SD card extender.
+Shuck the SD card extender, fit the bare assembly into the tray. Slide the "SD Cover & Screen Support" over the top of the SD card extender. Run the ribbon cable of the extender through the slot on the tray to the bottom, then come back up near the rear end through another opening, and then go through the opening on the back. This is to avoid some conflict against the Gotek screws.
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/floppy_combo_assembly_2.jpg width=600>
 
 Slide the faceplate onto the front of the tray. Slide the OLED screen into its slot between the faceplace and the screen support.
 
 *Note the faceplace is not fixed. This is for tolerance purpose.*
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/floppy_combo_assembly_3.jpg width=600>
+
+At last, fix the Gotek PCB onto the drive bay tray with some M3 screws and nuts. Make sure the SD card extender ribbon cable is out of the way.
 
 # CDROM Adapter Board
