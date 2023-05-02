@@ -1,6 +1,15 @@
 Board variant M5PA42 of the Asus SP98-N comes without the Intel SB82558B NIC populated. I checked various sources of information and pieced together the BOM.
 
 -------------
+# Prerequisites & Warning
+
+You need proper equipments and solid soldering skills to pull this one off. Don't bite what you can't chew.
+- Soldering iron with precise temperature control
+- Hot air rework station
+- Soldering supplies (solder, flux, soldering wick, etc)
+- EEPROM programmer (Optional)
+
+-------------
 # Resources
 
 - Boardview Software: [BoardViewer](http://boardviewer.net)
@@ -72,5 +81,7 @@ If you want to modify the MAC address during this step, there are some rules tha
 
 -------------
 # Component Map
+
+This is the component map for your reference.
 
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/nic/component_map.jpg>
