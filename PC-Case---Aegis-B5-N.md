@@ -14,12 +14,22 @@ Living in the present day, we obviously can't be bother by swapping real floppy 
 
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_sfr1m44-fu.jpg height=400>
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/gotek_pcb.jpg height=400>
+
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/oled.jpg width=500>
+<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/sd2ide.jpg width=300>
 <img src=>
 
-You will need a Gotek (preferably SFR1M44-FU) with the most common PCB design.
+Necessary parts:
+- Gotek (preferably SFR1M44-FU) with the most common PCB design.
+- 0.91" OLED screen
+- SD2IDE adapter
+- M3 screws and nuts - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Parts/M2%20M3%20Hex%20Screw%20%26%20Nut/info.md)
+- 3D Printed parts - [Link](https://github.com/jeffqchen/NLX-System-Resources/tree/main/3dprint/nlx_floppy_combo)
 
 Flash the Gotek with [FlashFloppy](https://github.com/keirf/flashfloppy), then replace the stock sectioned display with an OLED display.
 
-<img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/oled.jpg width=500>
+
+
+Fix the Gotek PCB onto the drive bay tray with M3
 
 # CDROM Adapter Board
