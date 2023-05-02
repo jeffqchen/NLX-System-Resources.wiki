@@ -38,9 +38,13 @@ Slide the faceplate onto the front of the tray. Slide the OLED screen into its s
 
 <img src=https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/case/floppy_combo_assembly_3.jpg width=600>
 
-Fix the Gotek PCB onto the drive bay tray with some M3 screws and nuts. Make sure the SD card extender ribbon cable is out of the way.
+Fit the buttons onto the faceplate. Place the Gotek PCB onto the drive bay, make sure the buttons are lined up with the printed buttons.
 
-Fix this entire assembly into the floppy drive slot of the metal cage with 4 M2 screws and nuts.
+Fix the PCB to the bottom tray with some M3 screws and nuts. Make sure the SD card extender ribbon cable is out of the way.
+
+Fix this entire assembly into the floppy drive slot of the metal cage with M2 screws and nuts.
+
+https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/floppy_sd_combo_naked.jpg?raw=true
 
 Flip over the metal cage, fix the "SD IDE Mount" to the bottom with some M3 screws and nuts.
 
