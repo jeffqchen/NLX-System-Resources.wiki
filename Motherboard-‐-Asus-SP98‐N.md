@@ -83,6 +83,10 @@ Use a standalone PCI-based video card when possible, and make sure you disable t
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/jumper_disable_vga.jpg">
 
+## Boot-Loop Due To USB Devices
+
+Some USB devices can cause the computer to boot-loop right after POST. If your computer is stuck in a boot loop, try removing any USB device first.
+
 ## Missing Onboard Network Adapter
 
 <img src="https://github.com/jeffqchen/NLX-System-Resources/blob/main/Pics/motherboard/missing_nic.jpg" width=600>
